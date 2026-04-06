@@ -1,2 +1,1 @@
-##Noah Bradwin
-#Management Engineering Student @ UWaterloo
+Management Engineering Student @ UWaterloo
